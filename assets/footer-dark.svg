@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="FORESTARMY Seasonal Footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D5A"/>
+      <stop offset="50%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#00E699"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="900" height="120" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="900" height="120" fill="#0D1321"/>
+
+    <!-- Animated Layered Waves -->
+    <path fill="url(#waveGrad1)" opacity="0.22">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,48 Q225,18 450,48 T900,48 L900,120 L0,120 Z;
+                M0,42 Q225,72 450,42 T900,42 L900,120 L0,120 Z;
+                M0,48 Q225,18 450,48 T900,48 L900,120 L0,120 Z"/>
+    </path>
+    <path fill="url(#waveGrad1)" opacity="0.32">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,66 Q225,92 450,66 T900,66 L900,120 L0,120 Z;
+                M0,74 Q225,44 450,74 T900,74 L900,120 L0,120 Z;
+                M0,66 Q225,92 450,66 T900,66 L900,120 L0,120 Z"/>
+    </path>
+
+    <!-- Signature Quote -->
+    <text x="450" y="54" text-anchor="middle" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" font-style="italic" fill="#F8FAFC">"I'm not here to take your money. I'm here to give you power — for free."</text>
+    <text x="450" y="84" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC" opacity="0.82">FORESTARMY  •  @itsmesatyavir  •  Free Forever</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="118.5" rx="15.5" fill="none" stroke="#243452" stroke-width="1.2"/>
+</svg>

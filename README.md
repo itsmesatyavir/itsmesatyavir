@@ -1,26 +1,48 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
-
-# Hi, I'm Satyavir (Satyarthi) 👋
-
-**Also known as FORESTARMY / SANDY**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&width=650&lines=I+explore+and+share+useful+tools;Helping+people+with+the+power+of+AI;Free+forever+-+never+charges+money)](https://git.io/typing-svg)
-
-### Connect with me
-
-<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
-&nbsp;&nbsp;
-<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
-&nbsp;&nbsp;
-<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img src="assets/hero-dark.svg" alt="FORESTARMY Dynamic Profile Banner" width="100%" />
+</picture>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=itsmesatyavir&style=flat-square&color=00FFAA)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00E699&center=true&vCenter=true&width=650&lines=I+explore+and+share+useful+free+tools;Learning+and+building+with+the+help+of+AI;Free+forever+%E2%80%94+never+charges+a+single+rupee)](https://git.io/typing-svg)
+
+<br/>
+
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="44" height="44" alt="YouTube" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="44" height="44" alt="Telegram" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/itsmesatyavir" title="GitHub">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+    <img src="https://cdn.simpleicons.org/github/181717" width="44" height="44" alt="GitHub" />
+  </picture>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="44" height="44" alt="Email" /></a>
+
+<br/><br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=itsmesatyavir&style=for-the-badge&color=00C896)
+
+</div>
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/world-zones-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/world-zones-light.svg" />
+  <img src="assets/world-zones-dark.svg" alt="Live Global Time and Seasonal Vibes" width="100%" />
+</picture>
+
+<sub>Themes automatically adapt to Day/Night, Seasons (Winter, Spring, Summer, Autumn), Global Festivals, and your GitHub Light/Dark Mode.</sub>
 
 </div>
 
@@ -28,44 +50,44 @@
 
 ### 🧑‍💻 About Me
 
-I explore the internet to find the most useful tools, software, and scripts, and I share them with my community so that everyone can use them for free. I'm not a professional developer. When I build something, I learn with the help of AI and work on top of tools and ideas created by public developers.
+Hi, I'm **Satyavir (Satyarthi)** — also known as **FORESTARMY** and **SANDY**.
 
-My goal is simple: make useful technology accessible to everyone, without asking for money in return.
+I'm **not a developer of any kind**. I'm a curious tech explorer who searches the internet for genuinely useful tools, software, and scripts, learns how they work with the help of **AI**, and shares them openly with my community — **100% free, always**.
 
-- 🔭 **What I do:** I explore, test, and share free tools and scripts
-- 🤖 **How I build:** I learn and build with the help of AI
-- 🌱 **Currently learning:** Advanced Python, AI integrations, and Web3
-- 💡 **Philosophy:** Everything I share is free. I never charge, and I never will.
-- ⚡ **Fun fact:** I'm "Batman who helps you" 🦇
+- 🔭 **What I do:** Explore, test, and share useful free tools and resources
+- 🤖 **How I create:** Learn and put things together with the help of AI
+- 🌍 **Community first:** Built on the open work of generous public developers
+- 💡 **Promise:** Everything I share is free. I never charge, and I never will.
+- 🦇 **Alias:** *"I'm Batman who helps you"*
 
 ---
 
 <div align="center">
 
-### 🙏 Grateful to AI & Open Source
-
-<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude-banner-v2.jpg" alt="Grateful to AI and Open Source" width="100%" />
-
-**Thank you, public developers**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gratitude-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/gratitude-light.svg" />
+  <img src="assets/gratitude-dark.svg" alt="Grateful to AI and Open Source" width="100%" />
+</picture>
 
 </div>
 
-None of this would be possible without AI and the generous open-source community. I'm truly grateful to:
+<br/>
 
-- 🤖 **AI** for helping me learn, build, and turn ideas into real tools
-- 🌍 **Public developers and the open-source community** for creating free tools that everyone can use, learn from, and build on
+None of what I share would exist without two pillars I am deeply thankful for:
 
-To everyone who shares their work openly: thank you. This profile exists because of you.
+- 🤖 **Artificial Intelligence** — for patiently teaching me, guiding me, and helping turn ideas into working tools.
+- 🌍 **Public Developers & the Open-Source Community** — for generously building and sharing free code that anyone in the world can learn from and benefit from.
+
+To every developer who publishes their work openly: **thank you**. This profile exists because of your generosity.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0066FF&height=100&section=header&animation=fadeIn" width="100%" />
-
-### 🛠️ Tech Stack
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,bash,nodejs,git,github,linux,vscode&theme=dark" alt="Skills" />
+### 🛠️ Tools & Ecosystem I Explore
+
+<img src="https://skillicons.dev/icons?i=py,js,html,css,bash,nodejs,git,github,linux,vscode&theme=dark" alt="Tools and Ecosystem" />
 
 <br/><br/>
 
@@ -74,36 +96,11 @@ To everyone who shares their work openly: thank you. This profile exists because
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![AI Tools](https://img.shields.io/badge/AI_Tools-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
-
-</div>
-
----
-
-### 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=radical&hide_border=true" alt="GitHub Streak" width="100%" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsmesatyavir&theme=radical" alt="Profile Summary" width="100%" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=itsmesatyavir&theme=radical" alt="Most Used Languages" width="100%" />
-
-<br/><br/>
-
-**Contribution Chart**
-
-<img src="https://ghchart.rshah.org/00FFAA/itsmesatyavir" alt="Contribution Chart" width="100%" />
+![AI Tools](https://img.shields.io/badge/AI_Assisted-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
@@ -111,50 +108,70 @@ To everyone who shares their work openly: thank you. This profile exists because
 
 <div align="center">
 
+### 📊 GitHub Overview & Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+  <img src="assets/stats-dark.svg" alt="Live GitHub Overview" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=default&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+</picture>
+
+<br/><br/>
+
+**Contribution Calendar**
+
+<img src="https://ghchart.rshah.org/00C896/itsmesatyavir" alt="Contribution Chart" width="100%" />
+
+</div>
+
+---
+
 <div align="center">
 
-### 📺 Content & Community
+### 🤝 Content, Community & Connect
 
-I share tutorials, tools, and free resources with my community. You can follow along and get support here:
+I share free tools, tutorials, and helpful tech resources with my community. Reach out or join anytime:
 
 <br/>
 
-<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
-&nbsp;&nbsp;
-<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
-&nbsp;&nbsp;
-<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
-
-<br/>
-
-🎥 [YouTube](https://www.youtube.com/c/ForestArmy) &nbsp;•&nbsp; 💬 [Telegram](https://t.me/forestarmy) &nbsp;•&nbsp; 🐙 [GitHub](https://github.com/itsmesatyavir)
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-Whether it's collaboration, project ideas, or just a tech conversation, feel free to reach out.
-
-<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
-&nbsp;&nbsp;
-<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
-&nbsp;&nbsp;
-<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="48" height="48" alt="YouTube" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="48" height="48" alt="Telegram" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/itsmesatyavir" title="GitHub">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+    <img src="https://cdn.simpleicons.org/github/181717" width="48" height="48" alt="GitHub" />
+  </picture>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" height="48" alt="Email" /></a>
 
 <br/><br/>
 
-> *"I'm not here to take your money. I'm here to give you power — for free."*
+[![YouTube](https://img.shields.io/badge/YouTube-ForestArmy-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/c/ForestArmy)
+&nbsp;
+[![Telegram](https://img.shields.io/badge/Telegram-@forestarmy-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/forestarmy)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-@itsmesatyavir-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/itsmesatyavir)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:business.forestarmy@gmail.com)
 
-⭐ **If you find my shared tools useful, consider giving them a star!**
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img src="assets/footer-dark.svg" alt="FORESTARMY Seasonal Footer" width="100%" />
+</picture>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00FFAA&height=120&section=footer&animation=fadeIn" width="100%" />
