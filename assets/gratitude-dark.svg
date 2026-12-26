@@ -7,30 +7,30 @@
   </defs>
   <g clip-path="url(#gratClip)">
     <rect x="0" y="0" width="900" height="220" fill="url(#gratBg)"/>
-    <path d="M-20,165 Q180,105 380,158 T920,120" fill="none" stroke="#FF4D5A" stroke-width="2.2" opacity="0.24"/>
-    <path d="M-20,185 Q240,145 480,180 T920,152" fill="none" stroke="#FFD166" stroke-width="1.6" opacity="0.18"/>
+    <path d="M-20,165 Q180,105 380,158 T920,120" fill="none" stroke="#FFD166" stroke-width="2.2" opacity="0.24"/>
+    <path d="M-20,185 Q240,145 480,180 T920,152" fill="none" stroke="#FF6B6B" stroke-width="1.6" opacity="0.18"/>
     <g transform="translate(122, 110)">
-      <circle cx="0" cy="-6" r="68" fill="#FF4D5A" opacity="0.11">
+      <circle cx="0" cy="-6" r="68" fill="#FFD166" opacity="0.11">
         <animate attributeName="r" values="62;74;62" dur="3.6s" repeatCount="indefinite"/>
       </circle>
-      <g stroke="#FF4D5A" stroke-width="2.2" stroke-linecap="round" opacity="0.75">
+      <g stroke="#FFD166" stroke-width="2.2" stroke-linecap="round" opacity="0.75">
         <line x1="0" y1="-64" x2="0" y2="-52"/><line x1="-38" y1="-50" x2="-30" y2="-40"/>
         <line x1="38" y1="-50" x2="30" y2="-40"/><line x1="-54" y1="-16" x2="-42" y2="-14"/>
         <line x1="54" y1="-16" x2="42" y2="-14"/>
         <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.6s" repeatCount="indefinite"/>
       </g>
-      <path d="M0,18 C-28,-2 -42,-22 -30,-38 C-19,-51 -4,-44 0,-32 C4,-44 19,-51 30,-38 C42,-22 28,-2 0,18 Z" fill="none" stroke="#FF4D5A" stroke-width="3.2" stroke-linejoin="round"/>
-      <g stroke="#FF4D5A" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <path d="M0,18 C-28,-2 -42,-22 -30,-38 C-19,-51 -4,-44 0,-32 C4,-44 19,-51 30,-38 C42,-22 28,-2 0,18 Z" fill="none" stroke="#FFD166" stroke-width="3.2" stroke-linejoin="round"/>
+      <g stroke="#FFD166" stroke-width="1.8" fill="none" stroke-linecap="round">
         <path d="M0,12 V-18"/><path d="M0,-2 L-14,-16 V-28"/><path d="M0,-6 L14,-20 V-30"/>
-        <circle cx="0" cy="-20" r="2.6" fill="#FF4D5A"/><circle cx="-14" cy="-30" r="2.6" fill="#FF4D5A"/><circle cx="14" cy="-32" r="2.6" fill="#FF4D5A"/>
+        <circle cx="0" cy="-20" r="2.6" fill="#FFD166"/><circle cx="-14" cy="-30" r="2.6" fill="#FFD166"/><circle cx="14" cy="-32" r="2.6" fill="#FFD166"/>
       </g>
-      <path d="M-54,44 C-38,32 -20,30 -4,34 L22,34 C32,34 40,26 48,22 C54,19 58,24 52,30 L34,44 C20,54 -8,56 -26,52 L-54,58 Z" fill="none" stroke="#FFD166" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-54,44 C-38,32 -20,30 -4,34 L22,34 C32,34 40,26 48,22 C54,19 58,24 52,30 L34,44 C20,54 -8,56 -26,52 L-54,58 Z" fill="none" stroke="#FF6B6B" stroke-width="2.6" stroke-linejoin="round"/>
     </g>
     <text x="236" y="66" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#F8FAFC">Grateful to AI &amp; Open Source</text>
     <text x="236" y="102" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#94A3B8">I'm not a developer by title — I explore, learn with the help of AI,</text>
     <text x="236" y="126" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#94A3B8">and share free tools built on the work of public developers.</text>
-    <rect x="236" y="148" width="530" height="36" rx="18" fill="rgba(15, 23, 42, 0.76)" stroke="#FF4D5A" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="256" y="171" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FF4D5A">💚 Thank you, AI &amp; Public Developers — Forever Grateful</text>
+    <rect x="236" y="148" width="530" height="36" rx="18" fill="rgba(15, 23, 42, 0.76)" stroke="#FFD166" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="256" y="171" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFD166">💚 Thank you, AI &amp; Public Developers — Forever Grateful</text>
   </g>
   <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="17.5" fill="none" stroke="#243452" stroke-width="1.5"/>
 </svg>
