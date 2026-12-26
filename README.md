@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="banner.jpg" alt="FORESTARMY Banner" width="100%" />
+<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
+<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
 
 </div>
 
@@ -42,7 +43,7 @@ My goal is simple: make useful technology accessible to everyone, without asking
 
 <div align="center">
 
-<img src="gratitude.jpg" alt="Grateful to AI & Open Source" width="85%" />
+<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude.jpg" alt="Grateful to AI & Open Source" width="85%" />
 
 </div>
 
