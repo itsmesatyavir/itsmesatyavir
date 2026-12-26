@@ -10,10 +10,13 @@
 
 ### Connect with me
 
-<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://skillicons.dev/icons?i=yt" alt="YouTube" /></a>
-<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="48" height="48" alt="Telegram" /></a>
-<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
+&nbsp;&nbsp;
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
 
 <br/>
 
@@ -41,7 +44,7 @@ My goal is simple: make useful technology accessible to everyone, without asking
 
 ### 🙏 Grateful to AI & Open Source
 
-<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude.jpg" alt="Grateful to AI and Open Source" width="100%" />
+<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude-banner-v2.jpg" alt="Grateful to AI and Open Source" width="100%" />
 
 **Thank you, public developers**
 
@@ -106,13 +109,29 @@ To everyone who shares their work openly: thank you. This profile exists because
 
 ---
 
+<div align="center">
+
+<div align="center">
+
 ### 📺 Content & Community
 
-I share tutorials, tools, and free resources with my community. You can follow along and get support on:
+I share tutorials, tools, and free resources with my community. You can follow along and get support here:
 
-- 🎥 **YouTube:** [youtube.com/forestarmy](https://www.youtube.com/c/ForestArmy)
-- 💬 **Telegram:** [t.me/forestarmy](https://t.me/forestarmy)
-- 🐙 **GitHub:** [@itsmesatyavir](https://github.com/itsmesatyavir)
+<br/>
+
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
+&nbsp;&nbsp;
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
+
+<br/>
+
+🎥 [YouTube](https://www.youtube.com/c/ForestArmy) &nbsp;•&nbsp; 💬 [Telegram](https://t.me/forestarmy) &nbsp;•&nbsp; 🐙 [GitHub](https://github.com/itsmesatyavir)
+
+</div>
 
 ---
 
@@ -122,13 +141,13 @@ I share tutorials, tools, and free resources with my community. You can follow a
 
 Whether it's collaboration, project ideas, or just a tech conversation, feel free to reach out.
 
-<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://skillicons.dev/icons?i=yt" width="56" alt="YouTube" /></a>
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="52" height="52" alt="YouTube" /></a>
 &nbsp;&nbsp;
 <a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
 &nbsp;&nbsp;
-<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="56" alt="GitHub" /></a>
+<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" /></a>
 &nbsp;&nbsp;
-<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="56" alt="Email" /></a>
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="52" height="52" alt="Email" /></a>
 
 <br/><br/>
 
