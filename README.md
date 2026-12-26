@@ -2,23 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
 
-</div>
-
-<div align="center">
-
 # Hi, I'm Satyavir (Satyarthi) 👋
 
 **Also known as FORESTARMY / SANDY**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&width=650&lines=I+explore+and+share+useful+tools;Helping+people+with+the+power+of+AI;Free+forever+-+never+charges+money)](https://git.io/typing-svg)
 
-[![YouTube](https://img.shields.io/badge/YouTube-ForestArmy-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/ForestArmy)
-[![Telegram](https://img.shields.io/badge/Telegram-@forestarmy-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/forestarmy)
-[![Email](https://img.shields.io/badge/Email-business.forestarmy@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:business.forestarmy@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-itsmesatyavir-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsmesatyavir)
+### Connect with me
 
-![Profile Views](https://komarev.com/ghpvc/?username=itsmesatyavir&style=for-the-badge&color=00FFAA)
-![Followers](https://img.shields.io/github/followers/itsmesatyavir?style=for-the-badge&logo=github&color=00FFAA)
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://skillicons.dev/icons?i=yt" alt="YouTube" /></a>
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="48" height="48" alt="Telegram" /></a>
+<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=itsmesatyavir&style=flat-square&color=00FFAA)
 
 </div>
 
@@ -38,11 +37,13 @@ My goal is simple: make useful technology accessible to everyone, without asking
 
 ---
 
-### 🙏 Gratitude
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude.jpg" alt="Grateful to AI & Open Source" width="85%" />
+### 🙏 Grateful to AI & Open Source
+
+<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/gratitude.jpg" alt="Grateful to AI and Open Source" width="100%" />
+
+**Thank you, public developers**
 
 </div>
 
@@ -55,7 +56,7 @@ To everyone who shares their work openly: thank you. This profile exists because
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0066FF&height=120&section=header&text=Tech%20Stack&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0066FF&height=100&section=header&animation=fadeIn" width="100%" />
 
 ### 🛠️ Tech Stack
 
@@ -63,11 +64,7 @@ To everyone who shares their work openly: thank you. This profile exists because
 
 <img src="https://skillicons.dev/icons?i=py,js,html,css,bash,nodejs,git,github,linux,vscode&theme=dark" alt="Skills" />
 
-</div>
-
-<div align="center">
-
-**Languages**
+<br/><br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -75,14 +72,10 @@ To everyone who shares their work openly: thank you. This profile exists because
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**Tools & Platforms**
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![AI Tools](https://img.shields.io/badge/AI_Tools-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
@@ -93,20 +86,21 @@ To everyone who shares their work openly: thank you. This profile exists because
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmesatyavir&show_icons=true&theme=radical&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmesatyavir&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=radical&hide_border=true" alt="GitHub Streak" width="100%" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsmesatyavir&theme=radical&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsmesatyavir&theme=radical" alt="Profile Summary" width="100%" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=itsmesatyavir&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=itsmesatyavir&theme=radical" alt="Most Used Languages" width="100%" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=itsmesatyavir&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
+**Contribution Chart**
+
+<img src="https://ghchart.rshah.org/00FFAA/itsmesatyavir" alt="Contribution Chart" width="100%" />
 
 </div>
 
@@ -128,11 +122,15 @@ I share tutorials, tools, and free resources with my community. You can follow a
 
 Whether it's collaboration, project ideas, or just a tech conversation, feel free to reach out.
 
-[![Telegram](https://img.shields.io/badge/Message_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/forestarmy)
-[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:business.forestarmy@gmail.com)
-[![YouTube](https://img.shields.io/badge/Subscribe_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/ForestArmy)
+<a href="https://www.youtube.com/c/ForestArmy" title="YouTube"><img src="https://skillicons.dev/icons?i=yt" width="56" alt="YouTube" /></a>
+&nbsp;&nbsp;
+<a href="https://t.me/forestarmy" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="52" height="52" alt="Telegram" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/itsmesatyavir" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="56" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="mailto:business.forestarmy@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="56" alt="Email" /></a>
 
-<br/>
+<br/><br/>
 
 > *"I'm not here to take your money. I'm here to give you power — for free."*
 
