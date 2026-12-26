@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
-<img src="https://raw.githubusercontent.com/itsmesatyavir/itsmesatyavir/main/banner.jpg" alt="FORESTARMY Banner" width="100%" />
 
 </div>
 
