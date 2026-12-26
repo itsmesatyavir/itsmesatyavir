@@ -1,31 +1,26 @@
 {
   "followers": 98,
-  "public_repos": 122,
-  "total_stars": 94,
-  "total_forks": 16,
-  "total_contributions": 571,
-  "best_streak": 11,
+  "public_repos": 12,
+  "total_stars": 7,
+  "total_forks": 0,
+  "total_contributions": 52,
+  "best_streak": 2,
   "member_since": "Feb 2025",
   "languages": [
     {
+      "name": "HTML",
+      "count": 2,
+      "pct": 33.3
+    },
+    {
       "name": "JavaScript",
-      "count": 42,
-      "pct": 48.8
+      "count": 2,
+      "pct": 33.3
     },
     {
       "name": "Python",
-      "count": 38,
-      "pct": 44.2
-    },
-    {
-      "name": "HTML",
-      "count": 5,
-      "pct": 5.8
-    },
-    {
-      "name": "Shell",
-      "count": 1,
-      "pct": 1.2
+      "count": 2,
+      "pct": 33.3
     }
   ]
 }

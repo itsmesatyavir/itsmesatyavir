@@ -12,34 +12,21 @@
     </linearGradient>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="900" height="320" rx="20"/>
-    </clipPath>
+    <clipPath id="cardClip"><rect x="0" y="0" width="900" height="320" rx="20"/></clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Sky Background -->
     <rect x="0" y="0" width="900" height="320" fill="url(#skyGrad)"/>
-
-    <!-- Subtle Ambient Aurora Ribbon -->
     <path d="M0,248 Q220,210 450,245 T900,226 L900,320 L0,320 Z" fill="#FF4D5A" opacity="0.06"/>
     <path d="M0,270 Q260,238 520,268 T900,255 L900,320 L0,320 Z" fill="#FFD166" opacity="0.07"/>
 
     
     <g stroke="#FF4D5A" stroke-width="1.2" fill="none" opacity="0.18">
-      <path d="M0,62 H60 L82,84 H115"/>
-      <circle cx="115" cy="84" r="3" fill="#FF4D5A"/>
-      <path d="M0,258 H48 L68,238 H108"/>
-      <circle cx="108" cy="238" r="3" fill="#FF4D5A"/>
-      <path d="M900,245 H832 L810,223 H765"/>
-      <circle cx="765" cy="223" r="3" fill="#FFD166"/>
-      <path d="M900,190 H852 L836,174 H805"/>
-      <circle cx="805" cy="174" r="2.5" fill="#FF4D5A"/>
+      <path d="M0,62 H60 L82,84 H115"/><circle cx="115" cy="84" r="3" fill="#FF4D5A"/>
+      <path d="M0,258 H48 L68,238 H108"/><circle cx="108" cy="238" r="3" fill="#FF4D5A"/>
+      <path d="M900,245 H832 L810,223 H765"/><circle cx="765" cy="223" r="3" fill="#FFD166"/>
     </g>
     
     <circle cx="610" cy="46" r="1.8" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0s" repeatCount="indefinite"/></circle>
@@ -52,7 +39,7 @@
 <circle cx="430" cy="55" r="1.4" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.4s" repeatCount="indefinite"/></circle>
 <circle cx="790" cy="148" r="1.2" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="1.7s" repeatCount="indefinite"/></circle>
 <circle cx="565" cy="90" r="1.5" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle>
-<g transform="translate(790, 74)"><circle cx="0" cy="0" r="34" fill="#FEF3C7" opacity="0.14"/><circle cx="0" cy="0" r="22" fill="#FEF3C7"/><circle cx="9" cy="-6" r="19" fill="#0D1526"/></g>
+<g transform="translate(796, 74)"><circle cx="0" cy="0" r="34" fill="#FEF3C7" opacity="0.14"/><circle cx="0" cy="0" r="22" fill="#FEF3C7"/><circle cx="9" cy="-6" r="19" fill="#0D1526"/></g>
     <g opacity="0.78"><circle cx="65" cy="-10" r="2.8" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;12,170;0,340" dur="7.5s" begin="-0.0s" repeatCount="indefinite"/></g>
 <g opacity="0.78"><circle cx="140" cy="-10" r="2.0" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;-10,170;0,340" dur="9.2s" begin="-1.4s" repeatCount="indefinite"/></g>
 <g opacity="0.78"><circle cx="225" cy="-10" r="3.2" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;15,170;0,340" dur="6.8s" begin="-2.1s" repeatCount="indefinite"/></g>
@@ -84,20 +71,15 @@
 <g opacity="0.65"><g transform="translate(676, 118) scale(0.95)"><path d="M0,20 Q8,24 18,22 L34,22 Q40,22 42,16 L38,14 L34,18 L14,18 L12,10 L4,10 L6,18 Z" fill="#F8FAFC"/><circle cx="19" cy="11" r="4" fill="#FF4D5A"/><circle cx="24" cy="9" r="1.5" fill="#FFFFFF"/><path d="M40,17 L64,15" stroke="#F8FAFC" stroke-width="1.2" opacity="0.7"/><path d="M64,15 L72,11 L78,12 L75,16 L77,22 L73,22 L71,17 L66,18 L64,22 L61,22 Z" fill="#F8FAFC"/><circle cx="79" cy="12" r="1.6" fill="#FF4D5A"/></g><animateTransform attributeName="transform" type="translate" values="0,0;44,-8;0,0" dur="9s" repeatCount="indefinite"/></g>
     
     <g transform="translate(48, 36)">
-      <!-- Glowing Aura -->
       <circle cx="88" cy="122" r="72" fill="#FF4D5A" opacity="0.10">
         <animate attributeName="r" values="66;76;66" dur="4s" repeatCount="indefinite"/>
       </circle>
       <circle cx="88" cy="122" r="56" fill="none" stroke="#FF4D5A" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.45">
         <animateTransform attributeName="transform" type="rotate" from="0 88 122" to="360 88 122" dur="28s" repeatCount="indefinite"/>
       </circle>
-      <!-- Shoulders & Cloak -->
       <path d="M26,184 Q34,148 64,138 L112,138 Q142,148 150,184 Z" fill="#0B1120" stroke="#FF4D5A" stroke-width="2.5" stroke-linejoin="round"/>
-      <!-- Hood -->
       <path d="M88,68 C58,68 44,98 48,142 C60,152 116,152 128,142 C132,98 118,68 88,68 Z" fill="#0B1120" stroke="#FF4D5A" stroke-width="2.8" stroke-linejoin="round"/>
-      <!-- Inner shadow face -->
       <path d="M88,82 C68,82 60,104 64,134 C74,142 102,142 112,134 C116,104 108,82 88,82 Z" fill="#050811"/>
-      <!-- Glowing Batman-style Eyes -->
       <path d="M71,111 L82,115 L73,118 Z" fill="#FF4D5A">
         <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
       </path>
@@ -109,28 +91,25 @@
     
 
     <!-- Live Theme Status Pill -->
-    <rect x="236" y="48" width="450" height="28" rx="14" fill="rgba(15, 23, 42, 0.72)" stroke="#FF4D5A" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="236" y="48" width="434" height="28" rx="14" fill="rgba(15, 23, 42, 0.76)" stroke="#FF4D5A" stroke-opacity="0.45" stroke-width="1.2"/>
     <circle cx="253" cy="62" r="4" fill="#FF4D5A">
       <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="266" y="66.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF4D5A" letter-spacing="0.6">❄️ WINTER NIGHT  •  🎄 MERRY CHRISTMAS &amp; HOLIDAYS</text>
+    <text x="266" y="66.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#FF4D5A" letter-spacing="0.5">❄️ WINTER NIGHT  •  🎄 MERRY CHRISTMAS &amp; HOLIDAYS</text>
 
     <!-- Main Identity -->
     <text x="236" y="138" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="2.5" filter="url(#glow)">FORESTARMY</text>
     <text x="238" y="170" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#94A3B8">Satyavir (Satyarthi)  •  @itsmesatyavir  •  aka SANDY</text>
 
-    <!-- Divider Accent -->
     <rect x="238" y="187" width="380" height="3" rx="1.5" fill="url(#accentBar)"/>
 
-    <!-- Core Mission -->
     <text x="238" y="218" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600" fill="#FF4D5A">Exploring Free Tools  •  Powered by AI  •  Shared Freely</text>
 
     <!-- Bottom Live Greeting Bar -->
-    <rect x="238" y="246" width="618" height="40" rx="10" fill="rgba(15, 23, 42, 0.72)" stroke="#243452" stroke-width="1"/>
+    <rect x="238" y="246" width="618" height="40" rx="10" fill="rgba(15, 23, 42, 0.76)" stroke="#243452" stroke-width="1"/>
     <text x="256" y="271" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">🌙 Good Night from India (IST)</text>
     <text x="838" y="271" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#94A3B8">6 days until 2027</text>
   </g>
 
-  <!-- Crisp Outer Border -->
   <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="19.5" fill="none" stroke="#243452" stroke-width="1.5"/>
 </svg>

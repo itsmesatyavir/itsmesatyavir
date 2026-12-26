@@ -2,12 +2,11 @@ name: Auto-Update Dynamic Profile Theme
 
 on:
   schedule:
-    # Runs every 3 hours to update Day/Night, Seasons, Festivals, World Zones & GitHub Stats
     - cron: "0 */3 * * *"
   workflow_dispatch:
     inputs:
       theme_override:
-        description: "Preview a specific theme or keep 'auto' for live detection"
+        description: "Theme mode ('auto' = live automatic)"
         required: true
         default: "auto"
         type: choice
@@ -16,14 +15,18 @@ on:
           - winter
           - spring
           - summer
+          - monsoon
           - autumn
           - christmas
           - new_year
-          - diwali
           - holi
+          - durga_puja
+          - diwali
+          - chhath
           - halloween
-          - day
-          - night
+          - eid
+          - lunar_new_year
+          - sankranti
 
 permissions:
   contents: write
@@ -32,28 +35,15 @@ jobs:
   update-theme:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Generate dynamic theme SVGs & live stats
-        env:
+      - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 scripts/generate_theme.py --override "${{ github.event.inputs.theme_override || 'auto' }}"
-
-      - name: Commit & push updated SVGs if changed
-        run: |
+        run: python3 scripts/generate_theme.py --override "${{ github.event.inputs.theme_override || 'auto' }}"
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore: auto-update dynamic profile theme & stats"
-            git push
-          fi
+          git diff --staged --quiet || (git commit -m "chore: auto-update profile theme" && git push)
