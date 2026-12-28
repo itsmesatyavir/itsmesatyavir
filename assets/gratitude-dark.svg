@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Grateful to AI and Public Developers">
   <defs>
     <linearGradient id="gratBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/><stop offset="55%" stop-color="#0D1526"/><stop offset="100%" stop-color="#122136"/>
+      <stop offset="0%" stop-color="#15142B"/><stop offset="55%" stop-color="#2D1E46"/><stop offset="100%" stop-color="#5E304F"/>
     </linearGradient>
     <clipPath id="gratClip"><rect x="0" y="0" width="900" height="220" rx="18"/></clipPath>
   </defs>
