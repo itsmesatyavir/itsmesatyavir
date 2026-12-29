@@ -96,7 +96,7 @@
     <!-- Bottom Live Greeting Bar -->
     <rect x="238" y="246" width="618" height="40" rx="10" fill="rgba(255, 255, 255, 0.88)" stroke="#CBD5E1" stroke-width="1"/>
     <text x="256" y="271" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">🌙 Good Night from India (IST)</text>
-    <text x="838" y="271" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#475569">3 days to 2027</text>
+    <text x="838" y="271" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#475569">2 days to 2027</text>
   </g>
 
   <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="19.5" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
