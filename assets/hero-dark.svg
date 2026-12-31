@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="FORESTARMY Dynamic Profile Banner">
   <defs>
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141126"/>
-      <stop offset="52%" stop-color="#2E1C47"/>
-      <stop offset="100%" stop-color="#59284A"/>
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="52%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#122136"/>
     </linearGradient>
     <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFD166"/>
@@ -29,7 +29,17 @@
       <path d="M900,245 H832 L810,223 H765"/><circle cx="765" cy="223" r="3" fill="#FF6B6B"/>
     </g>
     
-    <g transform="translate(796, 86)"><circle cx="0" cy="0" r="44" fill="#FB7185" opacity="0.16"><animate attributeName="r" values="40;48;40" dur="5s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="24" fill="#FB7185" opacity="0.92"/></g>
+    <circle cx="610" cy="46" r="1.8" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="655" cy="78" r="1.3" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="705" cy="38" r="2.0" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="745" cy="92" r="1.4" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="52" r="1.8" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="118" r="1.5" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="520" cy="40" r="1.2" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="1.1s" repeatCount="indefinite"/></circle>
+<circle cx="430" cy="55" r="1.4" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="790" cy="148" r="1.2" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="565" cy="90" r="1.5" fill="#F8FAFC" opacity="0.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<g transform="translate(796, 74)"><circle cx="0" cy="0" r="34" fill="#FEF3C7" opacity="0.14"/><circle cx="0" cy="0" r="22" fill="#FEF3C7"/><circle cx="9" cy="-6" r="19" fill="#0D1526"/></g>
     <g opacity="0.78"><circle cx="65" cy="-10" r="2.8" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;12,170;0,340" dur="7.5s" begin="-0.0s" repeatCount="indefinite"/></g>
 <g opacity="0.78"><circle cx="140" cy="-10" r="2.0" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;-10,170;0,340" dur="9.2s" begin="-1.4s" repeatCount="indefinite"/></g>
 <g opacity="0.78"><circle cx="225" cy="-10" r="3.2" fill="#E0F2FE"/><animateTransform attributeName="transform" type="translate" values="0,0;15,170;0,340" dur="6.8s" begin="-2.1s" repeatCount="indefinite"/></g>
@@ -69,11 +79,11 @@
     
 
     <!-- Live Theme Status Pill -->
-    <rect x="236" y="48" width="426" height="28" rx="14" fill="rgba(15, 23, 42, 0.76)" stroke="#FFD166" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="236" y="48" width="378" height="28" rx="14" fill="rgba(15, 23, 42, 0.76)" stroke="#FFD166" stroke-opacity="0.45" stroke-width="1.2"/>
     <circle cx="253" cy="62" r="4" fill="#FFD166">
       <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="266" y="66.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#FFD166" letter-spacing="0.5">❄️ WINTER EVENING  •  🎆 NEW YEAR 2027 COUNTDOWN</text>
+    <text x="266" y="66.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#FFD166" letter-spacing="0.5">❄️ WINTER NIGHT  •  🎆 HAPPY NEW YEAR 2027</text>
 
     <!-- Main Identity -->
     <text x="236" y="138" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="2.5" filter="url(#glow)">FORESTARMY</text>
@@ -85,8 +95,8 @@
 
     <!-- Bottom Live Greeting Bar -->
     <rect x="238" y="246" width="618" height="40" rx="10" fill="rgba(15, 23, 42, 0.76)" stroke="#243452" stroke-width="1"/>
-    <text x="256" y="271" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">🌇 Good Evening from India (IST)</text>
-    <text x="838" y="271" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#94A3B8">1 day to 2027</text>
+    <text x="256" y="271" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">🌙 Good Night from India (IST)</text>
+    <text x="838" y="271" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#94A3B8">Wishing you a joyful 2027</text>
   </g>
 
   <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="19.5" fill="none" stroke="#243452" stroke-width="1.5"/>
